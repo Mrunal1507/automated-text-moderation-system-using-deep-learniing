@@ -1,0 +1,11 @@
+node_modules/
+venv/
+__pycache__/
+.env
+frontend/node_modules/
+backend/node_modules/
+ai-moderation-api/__pycache__/
+ai-moderation-api/.venv/
+ai-moderation-api/roberta_finetuned/
+finalproject/roberta_env_gpu/
+ai-moderation-api/venv/
